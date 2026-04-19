@@ -1,9 +1,9 @@
 项目描述 / Project Description
 
-This project improves compatibility between generic PS2-to-USB adapters and the autotraintas tool, enabling Densha de Go controllers to function correctly on PC.
+This project improves compatibility between generic PS2-to-USB converter(eg.Sold in the Chinese mainland market) and the autotraintas tool, enabling Densha de Go controllers to function correctly on PC.
 It adds support for communication protocols used by common PS1/PS2-to-USB adapters available on the market.
 
-该项目提高了通用 PS2 转 USB 适配器与 autotraintas 工具之间的兼容性，使 Densha de Go 控制器能够在 PC 上正常工作。
+该项目提高了通用 PS2 转 USB 转换器（例如中国大陆市场在售的）与 autotraintas 工具之间的兼容性，使 Densha de Go 控制器能够在 PC 上正常工作。
 项目主要补充了常见 PS1/PS2 转 USB 转换器所使用的通信协议支持。
 
 免责声明 / Disclaimer
